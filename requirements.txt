@@ -1,0 +1,20 @@
+# LLM and Deep Learning
+torch>=2.0.0
+transformers>=4.30.0
+accelerate>=0.20.0
+bitsandbytes>=0.41.0
+
+# LLM APIs and Tools
+openai>=1.0.0
+langchain>=0.1.0
+llama-index>=0.9.0
+
+# Data and Processing
+requests>=2.31.0
+python-dotenv>=1.0.0
+tqdm>=4.65.0
+
+# Development and Utilities
+black>=23.0.0
+flake8>=6.0.0
+pytest>=7.4.0

@@ -1,0 +1,17 @@
+name: llm
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - jupyter
+  - jupyterlab
+  - ipython
+  - numpy
+  - pandas
+  - matplotlib
+  - scikit-learn
+  - pip-tools
+  - git
+  - pip:
+    - -r requirements.txt
